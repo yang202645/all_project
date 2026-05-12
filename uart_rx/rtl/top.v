@@ -18,7 +18,7 @@ else if(done_rx ==1)
         8'h22: led <= 4'b0010;
         8'h33: led <= 4'b0100;
         8'h14: led <= 4'b1000;
-        default: led <= 4'b1001;
+        default: led <= 4'b1101;
     endcase
 else    
     led <= led;
